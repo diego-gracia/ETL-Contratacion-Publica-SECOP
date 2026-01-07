@@ -1,0 +1,7 @@
+requests
+psycopg2-binary
+python-dateutil
+python-dotenv
+duckdb
+pandas
+ipywidgets

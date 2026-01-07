@@ -1,0 +1,20 @@
+-- =========================
+-- LIMPIEZA COMPLETA DE TABLAS
+-- =========================
+
+BEGIN;
+
+DROP TABLE IF EXISTS contratos CASCADE;
+DROP TABLE IF EXISTS entidad CASCADE;
+DROP TABLE IF EXISTS proveedor CASCADE;
+DROP TABLE IF EXISTS origenes CASCADE;
+DROP TABLE IF EXISTS tipos_contratos CASCADE;
+DROP TABLE IF EXISTS modalidad_contratacion CASCADE;
+DROP TABLE IF EXISTS estados CASCADE;
+DROP TABLE IF EXISTS locacion CASCADE;
+DROP TABLE IF EXISTS tipo_entidad CASCADE;
+DROP TABLE IF EXISTS sync_metadata CASCADE;
+DROP TABLE IF EXISTS contratos_ultima_version CASCADE;
+DROP TABLE IF EXISTS data_quality_checks CASCADE;
+
+COMMIT;
